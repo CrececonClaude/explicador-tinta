@@ -1,0 +1,43 @@
+{
+  "marca": "Crece con Claude",
+  "marcas": {"video": "vídeo", "capas": "capas", "claude": "claude", "intente": "intenté", "editor": "editor",
+    "hablando": "hablando", "claude2": "claude#2", "descargo": "descargó", "tres": "tres", "likes": "likes",
+    "fotograma": "fotograma", "doscientas": "doscientas", "subtitulos": "subtítulos", "tercio": "tercio",
+    "numeros": "números", "guion": "guion", "dos": "dos", "grabacion": "grabación", "gratis": "gratis",
+    "escenas": "escenas", "codigo": "código", "cajas": "cajas", "cilindros": "cilindros", "negra": "negra",
+    "cuatro": "cuatro", "nota": "nota", "cinco": "cinco#2", "final": "final", "propio": "propio",
+    "comparo": "comparó", "proxima": "próxima", "conversacion": "conversación", "comenta": "comenta"},
+  "rojas": ["no", "sin", "gratis", "negra", "conversación", "CLAUDE"],
+  "etiquetas": [
+    {"t": "VÍDEO", "en": "video-0.1", "hasta": "capas", "y": 390, "color": "#fffaf0", "tam": 130},
+    {"t": "5 CAPAS", "en": "capas", "hasta": "intente", "y": 390, "color": "#f6c445", "tam": 130},
+    {"t": "CLAUDE", "en": "claude", "hasta": "intente", "y": 450, "color": "#f0904a", "tam": 90},
+    {"t": "EDITOR", "en": "editor-0.3", "hasta": "hablando", "y": 390, "color": "#fffaf0", "tam": 120},
+    {"t": "SOLO CHAT", "en": "hablando", "hasta": "descargo", "y": 390, "color": "#a6f04a", "tam": 120},
+    {"t": "3 REELS", "en": "tres", "hasta": "likes", "y": 390, "color": "#5fd0e0", "tam": 130},
+    {"t": "+50.000", "sub": "likes cada uno", "en": "likes", "hasta": "fotograma", "y": 390, "color": "#ff6b5b", "tam": 130},
+    {"t": "FOTOGRAMAS", "tecleo": true, "en": "fotograma", "hasta": "doscientas", "y": 390, "color": "#f6c445", "tam": 105},
+    {"t": "220", "sub": "palabras por minuto", "en": "doscientas", "hasta": "subtitulos", "y": 390, "color": "#f6c445", "tam": 170},
+    {"t": "1 PALABRA", "en": "subtitulos", "hasta": "tercio", "y": 390, "color": "#5fd0e0", "tam": 125},
+    {"t": "0,27 s", "sub": "cada una", "en": "tercio", "hasta": "numeros", "y": 390, "color": "#f6c445", "tam": 150},
+    {"t": "GUION", "sub": "capa 1", "en": "guion", "hasta": "dos", "y": 390, "color": "#fffaf0", "tam": 130},
+    {"t": "VOZ", "sub": "capa 2", "en": "dos", "hasta": "escenas", "y": 390, "color": "#5fd0e0", "tam": 140},
+    {"t": "GRATIS", "en": "gratis", "hasta": "escenas", "y": 1560, "color": "#a6f04a", "tam": 100},
+    {"t": "ESCENAS", "sub": "capa 3", "en": "escenas", "hasta": "cuatro", "y": 390, "color": "#f0904a", "tam": 130},
+    {"t": "CÓDIGO", "tecleo": true, "en": "codigo", "hasta": "negra-0.1", "y": 1560, "color": "#a6f04a", "tam": 100},
+    {"t": "TINTA", "en": "negra", "hasta": "cuatro", "y": 1560, "color": "#fffaf0", "tam": 100},
+    {"t": "MÚSICA", "sub": "capa 4", "en": "cuatro", "hasta": "cinco", "y": 390, "color": "#b48af0", "tam": 130},
+    {"t": "SUBTÍTULOS", "sub": "capa 5", "en": "cinco", "hasta": "final", "y": 390, "color": "#f6c445", "tam": 110},
+    {"t": "COMPARADO", "en": "comparo", "hasta": "proxima", "y": 390, "color": "#a6f04a", "tam": 115},
+    {"t": "CONVERSACIÓN", "tecleo": true, "en": "conversacion", "hasta": "comenta", "y": 390, "color": "#f0904a", "tam": 92},
+    {"t": "COMENTA", "en": "comenta", "y": 390, "color": "#f6c445", "tam": 130}
+  ],
+  "signos": [
+    {"tipo": "x", "en": "video+0.15", "hasta": "capas", "x": 540, "y": 390, "tam": 230},
+    {"tipo": "x", "id": "xed", "en": "editor", "hasta": "hablando", "tam": 300},
+    {"tipo": "x", "id": "xmic", "en": "grabacion", "hasta": "gratis", "tam": 200},
+    {"tipo": "check", "id": "ck1", "en": "comparo", "hasta": "proxima", "tam": 150},
+    {"tipo": "check", "id": "ck2", "en": "comparo+0.2", "hasta": "proxima", "tam": 150},
+    {"tipo": "flecha", "id": "fl", "en": "comenta+0.25", "tam": 110}
+  ]
+}
